@@ -7,3 +7,5 @@ An auspicious goal to be sure, but it is more of a learning exercise as I'd like
 If it looks a bit sparse right now, thats because this repository is pretty new. I'm currently in the early stages of developing the understanding and requirements to build my own operating system. If you'd like something interesting to view, try [here](https://wiki.osdev.org/Main_Page). I owe those guys a lot, as I'm sure do countless others like me.
 
 And yes to anyone whose taken a look at the base repo, I found the community buttons and was curious about what they do. After all, an opensource project is the ultimate goal here.
+
+This project has sat dormant a long while, I realised I don't yet have the skills to complete it and plan to revisit again when I do.
